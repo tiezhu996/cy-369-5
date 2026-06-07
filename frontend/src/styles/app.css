@@ -148,10 +148,122 @@ body {
   font-weight: 700;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-menu {
+  flex: 1;
+  min-width: 0;
+}
+
+.nav-menu .ant-menu-item {
+  font-weight: 600;
+}
+
+.nav-menu .ant-menu-item-selected {
+  background: color-mix(in srgb, #b14f3b 12%, transparent) !important;
+  color: #b14f3b !important;
+}
+
+.nav-menu .ant-menu-item::after {
+  border-bottom: 3px solid #b14f3b !important;
+}
+
+.finance-page {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.finance-card {
+  border: 1px solid color-mix(in srgb, #271d1a 13%, transparent);
+  background: color-mix(in srgb, #f8f1ec 86%, white 14%);
+  box-shadow: 0 12px 36px color-mix(in srgb, #271d1a 8%, transparent);
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.finance-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 50px color-mix(in srgb, #271d1a 12%, transparent);
+}
+
+.finance-card .ant-statistic-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.finance-card .ant-statistic-content-value {
+  font-weight: 800;
+}
+
+.placeholder-page {
+  text-align: center;
+}
+
+.placeholder-page .pill {
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.finance-page .ant-card {
+  border: 1px solid color-mix(in srgb, #271d1a 13%, transparent);
+  background: color-mix(in srgb, #f8f1ec 86%, white 14%);
+  box-shadow: 0 12px 36px color-mix(in srgb, #271d1a 8%, transparent);
+  border-radius: 8px;
+}
+
+.finance-page .ant-card-head {
+  border-bottom: 1px solid color-mix(in srgb, #271d1a 10%, transparent);
+  font-weight: 700;
+}
+
+.finance-page .ant-table {
+  background: transparent;
+}
+
+.finance-page .ant-table-thead > tr > th {
+  background: color-mix(in srgb, #b14f3b 6%, transparent);
+  font-weight: 600;
+  border-bottom: 2px solid color-mix(in srgb, #b14f3b 20%, transparent);
+}
+
+.finance-page .ant-table-tbody > tr:hover > td {
+  background: color-mix(in srgb, #3d6b72 8%, transparent);
+}
+
+.finance-page .ant-tag {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
 @media (max-width: 860px) {
   .topbar {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .header-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .nav-menu {
+    overflow-x: auto;
   }
 
   .lead-grid {
